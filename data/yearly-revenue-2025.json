@@ -1,0 +1,213 @@
+{
+  "report": "prod-Portus Yearly Revenue (Quarterly Pricing)",
+  "period": "2025-01-31 to 2026-01-31",
+  "generated": "2026-02-25",
+  "methodology": "4 quarters × 5 chains, each quarter priced at its own end-of-quarter token prices",
+
+  "prices": {
+    "Q1_2025-01-31_to_2025-04-30": { "cow": 0.3031, "eth": 1813.71, "xdai": 1.0003, "bnb": null },
+    "Q2_2025-04-30_to_2025-07-31": { "cow": 0.3927, "eth": 3788.44, "xdai": 1.0000, "bnb": null },
+    "Q3_2025-07-31_to_2025-10-31": { "cow": 0.2184, "eth": 3845.21, "xdai": 1.0005, "bnb": 1095.74 },
+    "Q4_2025-10-31_to_2026-01-31": { "cow": 0.1751, "eth": 2732.46, "xdai": 1.0003, "bnb": 847.78 }
+  },
+
+  "quarterly_summary": {
+    "Q1": { "ethereum": 412332, "gnosis": 33052, "base": 185417, "arbitrum": 34617, "bnb": 0, "total": 665418 },
+    "Q2": { "ethereum": 521287, "gnosis": 22344, "base": 200050, "arbitrum": 33638, "bnb": 0, "total": 777319 },
+    "Q3": { "ethereum": 420569, "gnosis": 15408, "base": 192968, "arbitrum": 39795, "bnb": 0, "total": 668740 },
+    "Q4": { "ethereum": 94777, "gnosis": 16387, "base": 23816, "arbitrum": 24926, "bnb": 2052, "total": 161958 },
+    "annual": { "ethereum": 1448965, "gnosis": 87191, "base": 602251, "arbitrum": 132976, "bnb": 2052, "total": 2273435 }
+  },
+
+  "comparison_with_single_price": {
+    "single_price_total": 2272652,
+    "quarterly_price_total": 2273435,
+    "difference_usd": 783,
+    "difference_pct": 0.03,
+    "single_price_used": { "cow": 0.175, "eth": 2732, "date": "2026-01-30" }
+  },
+
+  "prod_portus_detail": {
+    "Q1": {
+      "note": "Prices from previous session, detailed breakdown not available in current context",
+      "ethereum": { "total_income": 412332 },
+      "gnosis": { "total_income": 33052 },
+      "base": { "total_income": 185417 },
+      "arbitrum": { "total_income": 34617 },
+      "bnb": { "total_income": 0 }
+    },
+    "Q2": {
+      "ethereum": {
+        "total_income": 521287.28,
+        "total_cow_reward_with_quote": 617605.34,
+        "slippage_eth": 44.03,
+        "income_eth": 1.42,
+        "total_kickbacks_in_eth": 28.13,
+        "service_fee": 108989.18
+      },
+      "gnosis": {
+        "total_income": 22344.10,
+        "total_cow_reward_with_quote": 56425.11,
+        "slippage_eth": 192.73,
+        "income_eth": -7.30,
+        "service_fee": 9957.37
+      },
+      "base": {
+        "total_income": 200049.93,
+        "total_cow_reward_with_quote": 460881.26,
+        "slippage_eth": 5.52,
+        "income_eth": -0.49,
+        "service_fee": 81331.99
+      },
+      "arbitrum": {
+        "total_income": 33638.18,
+        "total_cow_reward_with_quote": 83517.02,
+        "slippage_eth": 0.29,
+        "income_eth": -0.07,
+        "service_fee": 14738.30
+      },
+      "bnb": { "total_income": 0, "note": "No data - BNB not active" }
+    },
+    "Q3": {
+      "ethereum": {
+        "total_income": 420568.91,
+        "total_cow_reward_with_quote": 902779.86,
+        "slippage_eth": 24.60,
+        "income_eth": -1.36,
+        "total_kickbacks_in_eth": 34.87,
+        "service_fee": 159314.09
+      },
+      "gnosis": {
+        "total_income": 15407.95,
+        "total_cow_reward_with_quote": 68016.40,
+        "slippage_eth": 568.81,
+        "income_eth": -12.87,
+        "service_fee": 12002.89
+      },
+      "base": {
+        "total_income": 192967.97,
+        "total_cow_reward_with_quote": 790262.69,
+        "slippage_eth": 6.08,
+        "income_eth": -0.77,
+        "service_fee": 139458.12
+      },
+      "arbitrum": {
+        "total_income": 39795.16,
+        "total_cow_reward_with_quote": 194168.63,
+        "slippage_eth": 0.15,
+        "income_eth": -0.82,
+        "service_fee": 34265.05
+      },
+      "bnb": { "total_income": 0, "note": "No prod-Portus in results" }
+    },
+    "Q4": {
+      "ethereum": {
+        "total_income": 94777.13,
+        "total_cow_reward_with_quote": 252273.99,
+        "slippage_eth": 5.42,
+        "income_eth": 0.10,
+        "total_kickbacks_in_eth": 13.00,
+        "service_fee": 44518.94
+      },
+      "gnosis": {
+        "total_income": 16386.72,
+        "total_cow_reward_with_quote": 46729.10,
+        "slippage_eth": 8204.46,
+        "income_eth": -1.02,
+        "service_fee": 8246.31
+      },
+      "base": {
+        "total_income": 23816.15,
+        "total_cow_reward_with_quote": 121385.22,
+        "slippage_eth": 1.13,
+        "income_eth": -0.19,
+        "service_fee": 21420.92
+      },
+      "arbitrum": {
+        "total_income": 24925.87,
+        "total_cow_reward_with_quote": 111275.89,
+        "slippage_eth": 2.22,
+        "income_eth": -0.23,
+        "service_fee": 19636.92
+      },
+      "bnb": {
+        "total_income": 2051.62,
+        "total_cow_reward_with_quote": 7487.72,
+        "slippage_eth": 0.90,
+        "income_eth": -0.02,
+        "service_fee": 1321.36
+      }
+    }
+  },
+
+  "dune_execution_ids": {
+    "Q1": {
+      "ethereum": "01KJA013A4F52DBMPCV7GQXEJ4",
+      "gnosis": "01KJA013KZC9KY2F12X61Y86JK",
+      "base": "01KJA014FS6TS9F6AZBGPTDMTE",
+      "arbitrum": "01KJA015CQGW97H5EEK1QCA9XG",
+      "bnb": "01KJA0168CQH8VGTMXDJJR7551"
+    },
+    "Q2": {
+      "ethereum": "01KJA01747XPHPPHWVG0M2PPHX",
+      "gnosis": "01KJA0181TJ2J7245DQBFMYKTK",
+      "base": "01KJA018WE2ZQV65T3CKZX27PQ",
+      "arbitrum": "01KJA019T529XPP9RJS2RCNZFG",
+      "bnb": "01KJA01AK7996K77CMZPV9FG4E"
+    },
+    "Q3": {
+      "ethereum": "01KJA01FGQNHASVJKMEY616EGY",
+      "gnosis": "01KJA01GDZVTDQS4G2PWJWKB78",
+      "base": "01KJA01H88VYYBVP1VQFCY531T",
+      "arbitrum": "01KJA01J2W9WJQX19NFC3WPVQJ",
+      "bnb": "01KJA01K0ZZ3C3B920CAX3GCYT"
+    },
+    "Q4": {
+      "ethereum": "01KJA01KWSQD4MF4D89H4P73XX",
+      "gnosis": "01KJA01MQH7QXF43819Q1HKXEQ",
+      "base": "01KJA01NNG8ZB04G47VEM86TX8",
+      "arbitrum": "01KJA01PJE0XEDDXAP5AX4VR0Y",
+      "bnb": "01KJA01QA7WCKQEANYB97RHC14"
+    }
+  },
+
+  "dune_query_ids": {
+    "ethereum": 4456028,
+    "gnosis": 4445307,
+    "base": 4486376,
+    "arbitrum": 4442018,
+    "bnb": 6088438
+  },
+
+  "single_price_annual_by_chain": {
+    "note": "Full year query (2025-01-31 to 2026-01-31) with single snapshot price",
+    "ethereum": 1399650,
+    "base": 632998,
+    "arbitrum": 142549,
+    "gnosis": 95171,
+    "bnb": 2283,
+    "total": 2272652
+  },
+
+  "top5_other_solvers_annual_single_price": {
+    "prod-Rizzolver": 3044550,
+    "prod-Tsolver": 1347279,
+    "prod-Fractal": 1178497,
+    "prod-Kipseli": 789855,
+    "prod-Copium_Capital": 473359
+  },
+
+  "volume_top10_annual": {
+    "note": "From query 1756858 (V2: Ranked Active Solvers), full year",
+    "prod-Rizzolver": 26180000000,
+    "prod-Barter": 19250000000,
+    "prod-Kipseli": 9470000000,
+    "prod-Portus": 8980000000,
+    "prod-Fractal": 6720000000,
+    "prod-Quasi": 4940000000,
+    "prod-PLM": 4420000000,
+    "prod-Quasilabs": 3650000000,
+    "prod-Sector_Finance": 2190000000,
+    "prod-ApeOut_1inch": 1040000000
+  }
+}
